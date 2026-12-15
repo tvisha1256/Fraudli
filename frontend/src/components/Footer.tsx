@@ -48,7 +48,7 @@ export const TeamSection = () => {
               whileHover={{ y: -10 }}
               className="p-8 rounded-3xl glass-panel text-center group border-outline/10 hover:border-primary/30 transition-all bg-black/40 max-w-sm w-full"
             >
-              <div className="w-24 h-24 bg-surface-high rounded-full mx-auto mb-8 flex items-center justify-center border-2 border-outline/20 group-hover:border-primary transition-all">
+              <div className="w-25 h-25 bg-surface-high rounded-full mx-auto mb-8 flex items-center justify-center border-2 border-outline/20 group-hover:border-primary transition-all">
                 <User className="w-12 h-12 text-on-surface-variant/40 group-hover:text-primary transition-all" />
               </div>
               <h5 className="font-headline font-bold text-xl text-white mb-2 tracking-tight group-hover:text-primary transition-colors">{member.name}</h5>
